@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 30px 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      margin: 15px auto;
+      border-radius: 15px;
+      max-width: 300px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+
+    /* Profile Image */
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-top: 15px;
+      border: 3px solid #38bdf8;
+      box-shadow: 0 0 20px #38bdf8;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 35px #38bdf8;
+    }
+
+    .project-img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      padding: 10px 15px;
+      background: #38bdf8;
+      border: none;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 id="name">Santosh Kumar</h1>
+  <img class="profile-img" src="https://i.postimg.cc/DzqQTFJZ/Screenshot-2026-04-03-192001.png" alt="Profile photo of Santosh Kumar">
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a B.Tech student and web developer.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card">
+    <img class="project-img" src="https://via.placeholder.com/300" alt="Screenshot of Wallpaper App">
+    <p>Wallpaper App</p>
+  </div>
+  <div class="card">
+    <img class="project-img" src="https://via.placeholder.com/300" alt="Screenshot of AI Video Generator">
+    <p>AI Video Generator</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <button onclick="showMessage()">Click Me</button>
+  <p id="msg"></p>
+</section>
+
+<script>
+function showMessage() {
+  document.getElementById("msg").innerText = "Thanks for visiting!";
+}
+</script>
+
+</body>
+</html>
